@@ -2,9 +2,9 @@
 A Credit Evaluation Model for Sharing Economy System using Block Chain
 
 # Member
-Lee ji sung(이지성) 201333481 
-Joo Hyung Jin(주형진) 201333490 hjjooace@naver.com
-Na ji won(나지원) 
+Lee ji sung(이지성) <br>
+Joo Hyung Jin(주형진) hjjooace@naver.com <br>
+Na ji won(나지원) <br>
 
 Introduce
 ===============================================================
