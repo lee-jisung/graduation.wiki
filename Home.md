@@ -14,13 +14,13 @@ Na ji won(나지원) jiwoni108@naver.com<br>
 
 ***
 
-#Objective
+# Objective
 > * Reliability 
 > * Transparency
 
 ***
 
-#Installation
+# Installation
 >  * Web3 JavaScript app API for 0.2x.x
 > * Ganache (https://www.trufflesuite.com/ganache)
 > * MetaMask Chrome extension
