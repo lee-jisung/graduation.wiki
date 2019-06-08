@@ -31,5 +31,5 @@ Na ji won(나지원) jiwoni108@naver.com<br>
 
 # [1. Intrduction](https://github.com/lee-jisung/graduation/wiki/1.-Introduction)
 # [2. System Architecture](https://github.com/lee-jisung/graduation/wiki/2.-System-Architecture)
-[3. Implementation](https://github.com/lee-jisung/graduation/wiki/3.-Implementation)
+# [3. Implementation](https://github.com/lee-jisung/graduation/wiki/3.-Implementation)
 # [4. PPT](https://github.com/lee-jisung/graduation/wiki/3.-PPT)
