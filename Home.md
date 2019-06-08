@@ -22,12 +22,12 @@ Na ji won(나지원) jiwoni108@naver.com<br>
 
 # Installation
     * Web3 JavaScript app API for 0.2x.x
-   * Ganache (https://www.trufflesuite.com/ganache)
-   * MetaMask Chrome extension
-> (https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn)
-> * ARMSETUP7
-> * Eclipse
-> * Ethereum Contract ABI
+    * Ganache (https://www.trufflesuite.com/ganache)
+    * MetaMask Chrome extension
+    > (https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn)
+    > * ARMSETUP7
+    > * Eclipse
+    > * Ethereum Contract ABI
 
 # [1. Intrduction](https://github.com/lee-jisung/graduation/wiki/1.-Introduction)
 # [2. System Architecture](https://github.com/lee-jisung/graduation/wiki/2.-Development-Environment)
