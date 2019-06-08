@@ -15,8 +15,8 @@ Na ji won(나지원) jiwoni108@naver.com<br>
 ***
 
 # Objective
-> * Reliability 
-> * Transparency
+    * Reliability 
+    * Transparency
 
 ***
 
